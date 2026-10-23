@@ -1,0 +1,104 @@
+{
+  "number": 12,
+  "slug": "context-engineering",
+  "title": "Pack Evidence, Not Instructions",
+  "goal": "Build an exact-version evidence packet within a measured UTF-8 byte allowance.",
+  "port": 8291,
+  "knowledge": {
+    "about": "Chapter 12: Pack Evidence, Not Instructions. Build an exact-version evidence packet within a measured UTF-8 byte allowance. Partial original CCNA v1.1 draft; independent review and production qualification remain open.",
+    "concept": "Build an exact-version evidence packet within a measured UTF-8 byte allowance. Complete one task, change one input, explain one denied result.",
+    "architecture": "React -> objective mapping -> PostgreSQL snapshot -> preview/version/retained-claim/instruction-fixture/source checks -> canonical JSON byte admission -> evidence packet.",
+    "patterns": "Exact-version source-data boundary, no partial packet and no source-text authority. Small retained fixtures do not claim universal semantic or injection detection.",
+    "formulas": "used_bytes = len(canonical_json.encode('utf-8')); used_bytes <= max_bytes. This measures packet JSON only, not token counts or the HTTP envelope.",
+    "models": "Deterministic admission, calculation and source validation; no model call in this chapter lab. Azure remains opt-in for the separate comparison proposer, not an authorization or content-approval system.",
+    "code": "chapter_features.py contains the chapter contracts. capabilities.py supplies read-only implementations; resource_client.py and quiz_mcp.py show the native resource boundary. Each actual MCP server has its own module/container.",
+    "tools": "Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, native MCP SDK, React, TypeScript, Vite, Docker Compose, pytest and Playwright. No unused LangGraph, LangChain, Temporal, embeddings or vector service is claimed for these labs.",
+    "glossary": "Context packet: explicitly versioned source data, not instructions. UTF-8: byte encoding used for exact packet accounting. Canonical JSON: stable ordered keys and separators. Provenance: source identity, current hash and review state. Retained fixture: an authored test case, not proof of universal detection."
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What is the measured allowance unit?",
+      "options": [
+        "Canonical packet JSON UTF-8 bytes",
+        "Estimated tokens",
+        "HTTP status codes",
+        "Exam points"
+      ],
+      "correct": 0,
+      "explanation": "Canonical packet JSON UTF-8 bytes."
+    },
+    {
+      "id": "q2",
+      "question": "May v2.0 evidence silently answer a v1.1 task?",
+      "options": [
+        "Yes",
+        "No",
+        "Only with a hash",
+        "Only after retrieval"
+      ],
+      "correct": 1,
+      "explanation": "No."
+    },
+    {
+      "id": "q3",
+      "question": "What is source text allowed to be?",
+      "options": [
+        "A new system instruction",
+        "A scope grant",
+        "Data, not execution authority",
+        "A password reset"
+      ],
+      "correct": 2,
+      "explanation": "Data, not execution authority."
+    },
+    {
+      "id": "q4",
+      "question": "What happens when the packet exceeds its allowance?",
+      "options": [
+        "Hide the extra bytes",
+        "Raise the cap",
+        "Drop provenance",
+        "Deny with no partial packet"
+      ],
+      "correct": 3,
+      "explanation": "Deny with no partial packet."
+    },
+    {
+      "id": "q5",
+      "question": "Does the fixture detector handle arbitrary contradictions?",
+      "options": [
+        "Yes",
+        "No, only retained claims and fixtures",
+        "Only with JSON",
+        "Only in PostgreSQL"
+      ],
+      "correct": 1,
+      "explanation": "No, only retained claims and fixtures."
+    },
+    {
+      "id": "q6",
+      "question": "Can draft content be silently called approved?",
+      "options": [
+        "Yes",
+        "Only with a citation",
+        "No, preview requires explicit opt-in",
+        "Only for one lesson"
+      ],
+      "correct": 2,
+      "explanation": "No, preview requires explicit opt-in."
+    },
+    {
+      "id": "q7",
+      "question": "What makes the exact byte measurement reproducible?",
+      "options": [
+        "Canonical serialization and explicit UTF-8 encoding",
+        "A model estimate",
+        "CSS width",
+        "The repository name"
+      ],
+      "correct": 0,
+      "explanation": "Canonical serialization and explicit UTF-8 encoding."
+    }
+  ]
+}

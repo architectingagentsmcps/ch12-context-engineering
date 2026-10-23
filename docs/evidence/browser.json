@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "chapter": 12,
+  "checks": [
+    "chapter-specific overview",
+    "explicit draft admission and inspectable canonical evidence packet",
+    "version, stale, contradiction, instruction and byte-budget rejection without a partial packet",
+    "390px layout has no document-level horizontal overflow",
+    "common three-policy baseline preserved",
+    "all actual API methods, including PUT/DELETE, and self-hosted Swagger",
+    "specific flashcards and actual code inspection",
+    "seven original chapter-specific questions graded"
+  ],
+  "page_errors": [],
+  "scope": "Author-machine browser acceptance, not independent learner proof"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "chapter": 12,
+  "checks": [
+    "all six mapped objectives assemble; exact byte threshold passes, one byte less fails",
+    "mixed version, stale, contradictory and instruction fixtures emit no packet"
+  ],
+  "artifacts": {},
+  "recorded_at": "2026-10-22T12:47:03.213461+00:00",
+  "qualification": "Actual deterministic author-machine HTTP/MCP/PostgreSQL; not independent review or production qualification"
+}
